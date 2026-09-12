@@ -15,7 +15,7 @@
 
 ## 👋 About Me
 
-I'm a **Data Scientist** and a **Software Engineer** based in Morocco, passionate about building data-driven solutions that create real-world impact.
+I'm a **Data Scientist** and a **AI Engineer** based in Morocco, passionate about building data-driven solutions that create real-world impact.
 
 - 🔭 Currently building a **Decision Support System (DSS) for Water Resource Management** — integrating data pipelines, hydrological analysis, and predictive modeling
 - 🌱 Deepening my expertise in **Advanced ML**, **Cloud Architecture**, and **Scalable Web Applications**
