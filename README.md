@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- Banner — replace with your own via profileme.dev or capsule-render -->
-![header](https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=200&section=header&text=Rida%20SATER&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20%7C%20AI%20Engineer&descAlignY=58&descColor=d0e8ff)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=200&section=header&text=Rida%20SATER&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20Junior&descAlignY=58&descColor=d0e8ff)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rida-sater)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/RidaSater65763)
@@ -15,13 +14,13 @@
 
 ## 👋 About Me
 
-I'm a **Data Scientist** and a **AI Engineer** based in Morocco, passionate about building data-driven solutions that create real-world impact.
+I'm a **Data Scientist Junior** based in Morocco, focused on turning data into clear, actionable insights through **predictive modeling**, **data analysis**, and **machine learning**.
 
-- 🔭 Currently building a **Decision Support System (DSS) for Water Resource Management** — integrating data pipelines, hydrological analysis, and predictive modeling
-- 🌱 Deepening my expertise in **Advanced ML**, **Cloud Architecture**, and **Scalable Web Applications**
-- 🤝 Open to collaborate on **Data Science**, **Data Engineering**, and **Web Development** projects
-- 💬 Ask me about: `Machine Learning` · `NLP` · `Computer Vision` · `Software_Engineer`
-- ⚡ Fun fact: I bridge the gap between raw data and intuitive, user-facing products
+- 🔭 Currently building a **predictive model for future water inflows into dams in Morocco** — combining historical hydrological data, feature engineering, and time-series forecasting to support water resource planning
+- 🌱 Strengthening my skills in **Machine Learning**, **Time-Series Forecasting**, **Data Visualization**, and **Model Evaluation**
+- 🤝 Open to collaborate on **Data Science**, **Data Analysis**, and **ML projects**
+- 💬 Ask me about: `Python` · `Pandas` · `Scikit-learn` · `Data Visualization` · `Time-Series Forecasting`
+- ⚡ Fun fact: I enjoy turning messy datasets into clean, meaningful stories
 
 ---
 
@@ -29,40 +28,32 @@ I'm a **Data Scientist** and a **AI Engineer** based in Morocco, passionate abou
 
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-### Frameworks & Libraries
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+### Data Science & ML
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-### Databases
+### Databases & Tools
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
 ---
 
 ## 🚀 Current Project
 
-> **Decision Support System for Water Resource Management**
+> **Predictive Model for Future Water Inflows into Dams in Morocco**
 >
-> A data-intensive platform combining **real-time data integration**, **hydrological modeling**, and **ML-powered forecasting** to support evidence-based water management decisions.
+> A machine learning project aimed at forecasting future water inflows into Moroccan dams using historical hydrological and meteorological data. The goal is to support decision-making for water resource management and reservoir planning.
 >
-> `Python` · `Django` · `Scikit-learn` · `Docker` · `AWS`
+> `Python` · `Pandas` · `Scikit-learn` · `Time-Series Forecasting` · `Data Visualization`
 
 ---
 
@@ -87,20 +78,11 @@ I'm a **Data Scientist** and a **AI Engineer** based in Morocco, passionate abou
 
 > 📂 Browse all my work → [github.com/RIDASATER](https://github.com/RIDASATER?tab=repositories)
 
-<!-- Optionally pin your top 3 repos like this: -->
-<!--
-| Project | Description | Stack |
-|---|---|---|
-| [Project Name](link) | Short description | `Python` `Django` |
-| [Project Name](link) | Short description | `Flutter` `Firebase` |
-| [Project Name](link) | Short description | `TensorFlow` `OpenCV` |
--->
-
 ---
 
 ## 🤝 Let's Connect
 
-I'm always open to interesting projects, research collaborations, and knowledge exchange.
+I'm always open to interesting projects, learning opportunities, and knowledge exchange.
 
 <div align="center">
 
